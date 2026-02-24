@@ -1,0 +1,10 @@
+nama = input("Masukkan nama pembeli: ")
+total_belanja = float(input("Masukkan total belanja: "))
+status_member = input("Apakah pembeli adalah member? (ya/tidak): ").lower()
+
+if status_member == "ya":
+    total_bayar = total_belanja * 0.5  
+else:
+    total_bayar = total_belanja 
+
+print(f"Total yang harus dibayar oleh {nama} adalah: Rp{total_bayar:.2f}")
